@@ -14,6 +14,7 @@ Sou graduando em Ciência da Computação (8º semestre) na **Universidade Feder
 - 🗄️ Experiência com PostgreSQL e SQLite, APIs REST e WebSocket.
 - 📡 Projetos com ESP32, MQTT e LoRa, conectando hardware e software.
 - 🌱 Participante da Residência em TIC BRISA/UFCA (3ª turma, em nivelamento).
+- 🤖 Capacitação em Inteligência Artificial pela UFC (360h): ciência de dados, machine learning, PLN e visão computacional.
 
 ---
 
