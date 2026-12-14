@@ -2,14 +2,14 @@
 
 ### Desenvolvedor Full Stack | Python • React • TypeScript | IoT
 
-Sou graduando em Ciência da Computação (8º semestre) na **Universidade Federal do Cariri (UFCA)**, residente tecnológico no **PNAAT** e estagiário de suporte de TI na **Unileão**. Trabalho com desenvolvimento de aplicações web full stack, integração de APIs, bancos de dados e soluções de IoT aplicadas a problemas reais — como monitoramento industrial e inspeção automatizada por visão computacional.
+Sou graduando em Ciência da Computação (8º semestre) na **Universidade Federal do Cariri (UFCA)**, residente tecnológico no **PNAAT** e estagiário de suporte de TI na **Unileão**. Trabalho com desenvolvimento de aplicações web full stack, integração de APIs, bancos de dados e soluções de IoT aplicadas a problemas reais — como monitoramento industrial e inspeção automatizada com sensores ToF VL53L0X/L1X.
 
 ---
 
 ## 🧑‍💻 Sobre mim
 
 - 🎓 Graduando em Ciência da Computação pela UFCA (8º semestre, previsão de formatura em 2027) e Técnico em Informática.
-- 🔬 Residente tecnológico no PNAAT, atuando com monitoramento industrial via IoT e visão computacional.
+- 🔬 Residente tecnológico no PNAAT, atuando com monitoramento industrial via IoT e inspeção automatizada com sensores ToF VL53L0X/L1X.
 - 💻 Desenvolvimento full stack com Python (FastAPI) no backend e React + TypeScript no frontend.
 - 🗄️ Experiência com PostgreSQL e SQLite, APIs REST e WebSocket.
 - 📡 Projetos com ESP32, MQTT e LoRa, conectando hardware e software.
@@ -45,8 +45,8 @@ Sou graduando em Ciência da Computação (8º semestre) na **Universidade Feder
 
 ## 🚀 Projetos em destaque
 
-- **Monitoramento de Produção Industrial (PNAAT)** — Aplicação full stack de monitoramento de esteira industrial: sensores IoT, controle de produção, perdas e descartes, dashboard e relatórios em tempo real. React, TypeScript, Python, FastAPI, PostgreSQL, ESP32, MQTT/LoRa e WebSocket.
-- **[Inspeção Automatizada de Garrafas PET (PNAAT)](https://github.com/miguelw11/tcc-pnaat)** — Sistema de inspeção por visão computacional com processamento de imagens, API, banco SQLite e dashboard.
+- **Monitoramento de Produção Industrial (PNAAT)** — Sistema de monitoramento de esteira de solados: sensores ToF VL53L0X/L1X para contagem de pares, totens onde operadores registram descartes por motivo (antes da entrada e após a saída) e dashboard web com detalhes da produção, pares de entrada/saída e descartes com motivo registrado. React, TypeScript, Python, FastAPI, PostgreSQL, ESP32, MQTT/LoRa e WebSocket.
+- **[Inspeção Automatizada de Garrafas PET (PNAAT — laboratório maker)](https://github.com/miguelw11/tcc-pnaat)** — Sistema de inspeção de garrafas PET por visão computacional, com processamento de imagens, API, banco SQLite e dashboard.
 - **Paint** — Aplicação em C com conceitos de computação gráfica e transformações geométricas.
 - **Projeto de Grafos — Labirinto** — Aplicação de teoria dos grafos na representação e resolução de labirintos.
 - **Sistemas Distribuídos** — Atividades práticas com sockets, RPC e comunicação entre processos.
